@@ -9,8 +9,8 @@ Two more possible breaking changes:
 * aecSpacer.wrapper() renamed to aecSpacer.wrap()
 ...mostly to remain consistent with a function naming convention used in aecSpace where functions like aecSpace.move() and aecSpace.mirror() are named as imperatives.
 
-This revision fixes numerous function summary typos and a bug in aecSpace.setColor() that cause the function to fail to properly set the default random color.
+This revision fixes numerous function summary typos and a bug in aecSpace.setColor() that cause the function to improperly set the default random color.
 
-Add aecSpaceMirrorExample.py as a very simple example of using the aecSpace.mirror() function. I'll elaborate this to show to use a couple of options.
+Add aecSpaceMirrorExample.py as a very simple example of using the aecSpace.mirror() function. I'll elaborate this to show to use of a couple of options.
 
 I'm using docX to generate the html docs. Please let me know if this is annoying and what the better option might be.
